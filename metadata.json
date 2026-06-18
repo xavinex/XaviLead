@@ -1,0 +1,6 @@
+{
+  "name": "EasyOutreach",
+  "description": "AI-Powered Prospecting, Email Campaigns and Unified Inbox",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
